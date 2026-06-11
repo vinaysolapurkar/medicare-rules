@@ -1,0 +1,78 @@
+[
+  {
+    "year": 2023,
+    "source": "live_cms",
+    "url": "https://www.cms.gov/newsroom/fact-sheets/2023-medicare-advantage-part-d-rate-announcement",
+    "file": "/Users/popeye/medicare-rules/annual-rate-announcements/archive/2023-announcement.html",
+    "size": 66722
+  },
+  {
+    "year": 2024,
+    "source": "live_cms",
+    "url": "https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/announcements-and-documents/2024",
+    "file": "/Users/popeye/medicare-rules/annual-rate-announcements/archive/2024-announcement.html",
+    "size": 197082
+  },
+  {
+    "year": 2025,
+    "source": "live_cms",
+    "url": "https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/announcements-and-documents/2025",
+    "file": "/Users/popeye/medicare-rules/annual-rate-announcements/archive/2025-announcement.html",
+    "size": 197583
+  },
+  {
+    "year": 2026,
+    "source": "live_cms",
+    "url": "https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/announcements-and-documents/2026",
+    "file": "/Users/popeye/medicare-rules/annual-rate-announcements/archive/2026-announcement.html",
+    "size": 197575
+  },
+  {
+    "year": 2015,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2015-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  },
+  {
+    "year": 2016,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2016-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  },
+  {
+    "year": 2017,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2017-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  },
+  {
+    "year": 2018,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2018-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  },
+  {
+    "year": 2019,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2019-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  },
+  {
+    "year": 2020,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2020-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  },
+  {
+    "year": 2021,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2021-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  },
+  {
+    "year": 2022,
+    "source": "wayback",
+    "original": "https://cms.gov/newsroom/fact-sheets/2022-medicare-advantage-capitation-rates-and-part-d-payment-parameters",
+    "error": "not archived"
+  }
+]
